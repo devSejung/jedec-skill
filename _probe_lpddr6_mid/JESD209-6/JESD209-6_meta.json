@@ -1,0 +1,426 @@
+{
+  "table_of_contents": [
+    {
+      "title": "7.3 WCK Operation",
+      "heading_level": null,
+      "page_id": 220,
+      "polygon": [
+        [
+          71.419921875,
+          76.18359375
+        ],
+        [
+          196.68798828125,
+          76.18359375
+        ],
+        [
+          196.68798828125,
+          88.24005126953125
+        ],
+        [
+          70.224609375,
+          88.24005126953125
+        ]
+      ]
+    },
+    {
+      "title": "7.3.1 WCK2CK Synchronization Operation",
+      "heading_level": null,
+      "page_id": 220,
+      "polygon": [
+        [
+          71.419921875,
+          101.70703125
+        ],
+        [
+          323.3719787597656,
+          101.70703125
+        ],
+        [
+          323.3719787597656,
+          114.0400390625
+        ],
+        [
+          71.419921875,
+          114.0400390625
+        ]
+      ]
+    },
+    {
+      "title": "7.3.1.1 WCK2CK Synchronization",
+      "heading_level": null,
+      "page_id": 220,
+      "polygon": [
+        [
+          70.5234375,
+          127.23046875
+        ],
+        [
+          275.41998291015625,
+          127.23046875
+        ],
+        [
+          275.41998291015625,
+          139.86004638671875
+        ],
+        [
+          70.5234375,
+          139.86004638671875
+        ]
+      ]
+    },
+    {
+      "title": "7.3.1.2 WCK2CK Synchronization Mode",
+      "heading_level": null,
+      "page_id": 220,
+      "polygon": [
+        [
+          72.0,
+          472.3401184082031
+        ],
+        [
+          310.03997802734375,
+          471.0234375
+        ],
+        [
+          310.03997802734375,
+          484.3401184082031
+        ],
+        [
+          70.822265625,
+          484.9453125
+        ]
+      ]
+    },
+    {
+      "title": "7.3.2 WCK2CK Training",
+      "heading_level": null,
+      "page_id": 220,
+      "polygon": [
+        [
+          71.12109375,
+          655.2800903320312
+        ],
+        [
+          217.41200256347656,
+          654.71484375
+        ],
+        [
+          217.41200256347656,
+          667.2800827026367
+        ],
+        [
+          71.12109375,
+          667.2800827026367
+        ]
+      ]
+    },
+    {
+      "title": "7.3.3 Auto-Sync Off Mode",
+      "heading_level": null,
+      "page_id": 221,
+      "polygon": [
+        [
+          72.0,
+          76.24005126953125
+        ],
+        [
+          229.37599182128906,
+          75.41015625
+        ],
+        [
+          229.37599182128906,
+          88.24005126953125
+        ],
+        [
+          71.419921875,
+          88.55859375
+        ]
+      ]
+    },
+    {
+      "title": "7.3.3.1 Read with WCK2CK Synchronization",
+      "heading_level": null,
+      "page_id": 221,
+      "polygon": [
+        [
+          71.71875,
+          183.3046875
+        ],
+        [
+          335.4200134277344,
+          181.7578125
+        ],
+        [
+          335.4200134277344,
+          195.9600830078125
+        ],
+        [
+          70.5234375,
+          195.9600830078125
+        ]
+      ]
+    },
+    {
+      "title": "7.3.3.1 Read with WCK2CK Synchronization (cont'd)",
+      "heading_level": null,
+      "page_id": 222,
+      "polygon": [
+        [
+          70.224609375,
+          76.24005126953125
+        ],
+        [
+          377.3599853515625,
+          76.24005126953125
+        ],
+        [
+          377.3599853515625,
+          88.9453125
+        ],
+        [
+          70.224609375,
+          88.9453125
+        ]
+      ]
+    },
+    {
+      "title": "7.3.3.1 Read with WCK2CK Synchronization (cont'd)",
+      "heading_level": null,
+      "page_id": 223,
+      "polygon": [
+        [
+          71.71875,
+          76.24005126953125
+        ],
+        [
+          377.3599853515625,
+          75.41015625
+        ],
+        [
+          377.3599853515625,
+          88.24005126953125
+        ],
+        [
+          70.5234375,
+          88.55859375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 220,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          162
+        ],
+        [
+          "Line",
+          59
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 221,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          227
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 222,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          729
+        ],
+        [
+          "TableCell",
+          334
+        ],
+        [
+          "Line",
+          68
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 223,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          883
+        ],
+        [
+          "TableCell",
+          562
+        ],
+        [
+          "Line",
+          97
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Table",
+          3
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/JESD209-6"
+}

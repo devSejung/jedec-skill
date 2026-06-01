@@ -1,0 +1,402 @@
+{
+  "table_of_contents": [
+    {
+      "title": "LOW POWER DOUBLE DATA RATE (LPDDR) 5/5X",
+      "heading_level": null,
+      "page_id": 38,
+      "polygon": [
+        [
+          175.7109375,
+          73.77642822265625
+        ],
+        [
+          436.32086181640625,
+          72.31640625
+        ],
+        [
+          436.32086181640625,
+          84.81640625
+        ],
+        [
+          174.515625,
+          84.81640625
+        ]
+      ]
+    },
+    {
+      "title": "1 Scope",
+      "heading_level": null,
+      "page_id": 38,
+      "polygon": [
+        [
+          71.71875,
+          141.82391357421875
+        ],
+        [
+          137.92401123046875,
+          140.37890625
+        ],
+        [
+          137.92401123046875,
+          153.82391357421875
+        ],
+        [
+          71.71875,
+          153.82391357421875
+        ]
+      ]
+    },
+    {
+      "title": "2 Overview",
+      "heading_level": null,
+      "page_id": 38,
+      "polygon": [
+        [
+          72.02399444580078,
+          314.7890625
+        ],
+        [
+          157.14801025390625,
+          313.2421875
+        ],
+        [
+          157.14801025390625,
+          327.1339111328125
+        ],
+        [
+          71.12109375,
+          327.1339111328125
+        ]
+      ]
+    },
+    {
+      "title": "2.1 Features",
+      "heading_level": null,
+      "page_id": 38,
+      "polygon": [
+        [
+          72.017578125,
+          344.56640625
+        ],
+        [
+          152.701171875,
+          343.01953125
+        ],
+        [
+          152.52798461914062,
+          357.3739318847656
+        ],
+        [
+          70.822265625,
+          357.3739318847656
+        ]
+      ]
+    },
+    {
+      "title": "2.2 Functional Description",
+      "heading_level": null,
+      "page_id": 38,
+      "polygon": [
+        [
+          71.71875,
+          407.6015625
+        ],
+        [
+          225.69198608398438,
+          406.0546875
+        ],
+        [
+          225.69198608398438,
+          420.49395751953125
+        ],
+        [
+          71.71875,
+          420.49395751953125
+        ]
+      ]
+    },
+    {
+      "title": "2.2 Functional Description (Cont'd)",
+      "heading_level": null,
+      "page_id": 39,
+      "polygon": [
+        [
+          72.017578125,
+          73.86328125
+        ],
+        [
+          263.6159973144531,
+          72.31640625
+        ],
+        [
+          263.6159973144531,
+          86.00396728515625
+        ],
+        [
+          70.822265625,
+          86.00396728515625
+        ]
+      ]
+    },
+    {
+      "title": "2.2.1 Pad Definition and Description",
+      "heading_level": null,
+      "page_id": 40,
+      "polygon": [
+        [
+          71.419921875,
+          73.08984375
+        ],
+        [
+          266.9119873046875,
+          73.08984375
+        ],
+        [
+          266.9119873046875,
+          86.00396728515625
+        ],
+        [
+          70.224609375,
+          86.00396728515625
+        ]
+      ]
+    },
+    {
+      "title": "2.2.2 Pin per Byte",
+      "heading_level": null,
+      "page_id": 41,
+      "polygon": [
+        [
+          71.419921875,
+          74.00396728515625
+        ],
+        [
+          172.06399536132812,
+          72.703125
+        ],
+        [
+          172.06399536132812,
+          86.00396728515625
+        ],
+        [
+          71.419921875,
+          86.00396728515625
+        ]
+      ]
+    },
+    {
+      "title": "2.2.3 LPDDR5/LPDDR5X Bank Architecture",
+      "heading_level": null,
+      "page_id": 41,
+      "polygon": [
+        [
+          71.71875,
+          397.16015625
+        ],
+        [
+          313.25,
+          395.61328125
+        ],
+        [
+          313.25,
+          409.21392822265625
+        ],
+        [
+          70.5234375,
+          409.21392822265625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 38,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          133
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Code",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 39,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          84
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 40,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          176
+        ],
+        [
+          "Line",
+          51
+        ],
+        [
+          "TableCell",
+          51
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 41,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          319
+        ],
+        [
+          "TableCell",
+          159
+        ],
+        [
+          "Line",
+          58
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/JESD209-5C"
+}

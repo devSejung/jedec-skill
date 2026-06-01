@@ -1,0 +1,29 @@
+{
+  "doc": "JESD209-5C",
+  "generation": "LPDDR5",
+  "revision": "C",
+  "backend": "marker",
+  "input_pdf": "synthetic.pdf",
+  "output_dir": "/home/eon/work/jesd_skill/sample_docs/lpddr5_mock",
+  "pages_detected": [
+    142,
+    143
+  ],
+  "page_count": 2,
+  "section_count": 3,
+  "table_count": 2,
+  "figure_count": 1,
+  "image_count": 1,
+  "artifacts": {
+    "clean_md": "clean.md",
+    "sections_jsonl": "sections.jsonl",
+    "tables_jsonl": "tables.jsonl",
+    "figures_jsonl": "figures.jsonl",
+    "manifest_json": "manifest.json",
+    "images_dir": "images"
+  },
+  "backend_metadata": {
+    "backend": "marker",
+    "synthetic_fixture": true
+  }
+}

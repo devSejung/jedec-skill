@@ -1,0 +1,269 @@
+{
+  "summary": {
+    "clean_md": true,
+    "sections_jsonl": true,
+    "tables_jsonl": true,
+    "figures_jsonl": true,
+    "manifest_json": true
+  },
+  "manifest": {
+    "doc": "JESD209-5C",
+    "generation": "LPDDR5",
+    "revision": "C",
+    "backend": "marker",
+    "input_pdf": "synthetic.pdf",
+    "output_dir": "/home/eon/work/jesd_skill/sample_docs/lpddr5_mock",
+    "pages_detected": [
+      142,
+      143
+    ],
+    "page_count": 2,
+    "section_count": 3,
+    "table_count": 2,
+    "figure_count": 1,
+    "image_count": 1,
+    "artifacts": {
+      "clean_md": "clean.md",
+      "sections_jsonl": "sections.jsonl",
+      "tables_jsonl": "tables.jsonl",
+      "figures_jsonl": "figures.jsonl",
+      "manifest_json": "manifest.json",
+      "images_dir": "images"
+    },
+    "backend_metadata": {
+      "backend": "marker",
+      "synthetic_fixture": true
+    }
+  },
+  "jsonl_validity": {
+    "sections_jsonl": true,
+    "tables_jsonl": true,
+    "figures_jsonl": true
+  },
+  "required_fields": {
+    "sections_missing": [],
+    "tables_missing": [],
+    "figures_missing": []
+  },
+  "page_metadata": {
+    "pages_detected": 2,
+    "first_page_number": 142,
+    "last_page_number": 143,
+    "records_missing_page_info": 0
+  },
+  "sections": {
+    "section_count": 3,
+    "top_level_section_count": 1,
+    "subsection_count": 2,
+    "empty_sections": 1,
+    "suspicious_titles": 0
+  },
+  "tables": {
+    "table_count": 2,
+    "timing_tables": 1,
+    "mode_register_tables": 1,
+    "command_or_truth_tables": 0,
+    "tables_with_zero_columns": 0,
+    "tables_with_zero_rows_and_empty_markdown": 0,
+    "tables_with_warnings": 0
+  },
+  "figures": {
+    "figure_count": 1,
+    "image_file_count": 1,
+    "broken_image_references": 0,
+    "missing_caption": 0
+  },
+  "keyword_smoke_test": {
+    "terms": [
+      {
+        "term": "tRFC",
+        "clean_md": 1,
+        "sections_jsonl": 1,
+        "tables_jsonl": 2,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3 p142",
+          "table AC Timing Parameters p142"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "tRCD",
+        "clean_md": 1,
+        "sections_jsonl": 1,
+        "tables_jsonl": 2,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3 p142",
+          "table AC Timing Parameters p142"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "tRP",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "tRAS",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "tFAW",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "tCK",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "MR13",
+        "clean_md": 4,
+        "sections_jsonl": 4,
+        "tables_jsonl": 3,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3 p142",
+          "section 12.3.1 p143",
+          "table MR13 Definition p143"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "MR14",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "MRW",
+        "clean_md": 1,
+        "sections_jsonl": 1,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3.1 p143"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "MRR",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "MPC",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "WCK",
+        "clean_md": 1,
+        "sections_jsonl": 1,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3 p142"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "ODT",
+        "clean_md": 2,
+        "sections_jsonl": 2,
+        "tables_jsonl": 2,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3.1 p143",
+          "table MR13 Definition p143"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "DBI",
+        "clean_md": 3,
+        "sections_jsonl": 3,
+        "tables_jsonl": 2,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3 p142",
+          "section 12.3.1 p143",
+          "table MR13 Definition p143"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "Refresh",
+        "clean_md": 1,
+        "sections_jsonl": 1,
+        "tables_jsonl": 2,
+        "figures_jsonl": 0,
+        "example_locations": [
+          "section 12.3 p142",
+          "table AC Timing Parameters p142"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "Read",
+        "clean_md": 2,
+        "sections_jsonl": 2,
+        "tables_jsonl": 0,
+        "figures_jsonl": 1,
+        "example_locations": [
+          "section 12.3 p142",
+          "figure Figure 23 p142"
+        ],
+        "status": "OK"
+      },
+      {
+        "term": "Write",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      },
+      {
+        "term": "Command",
+        "clean_md": 0,
+        "sections_jsonl": 0,
+        "tables_jsonl": 0,
+        "figures_jsonl": 0,
+        "example_locations": [],
+        "status": "SUSPICIOUS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jedec-convert"
+version = "0.1.0"
+description = "Convert JEDEC JESD209 PDFs into clean Markdown and structured JSONL."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "OpenAI Codex" }
+]
+dependencies = []
+
+[project.scripts]
+jedec-convert = "jedec_convert.cli:main"
+
+[tool.setuptools]
+packages = ["jedec_convert", "jedec_convert.backends"]

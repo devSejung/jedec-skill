@@ -1,0 +1,342 @@
+{
+  "table_of_contents": [
+    {
+      "title": "4.19 Refresh command Cont'd)",
+      "heading_level": null,
+      "page_id": 170,
+      "polygon": [
+        [
+          71.71875,
+          64.96875
+        ],
+        [
+          236.8285675048828,
+          63.421875
+        ],
+        [
+          236.8285675048828,
+          76.19989013671875
+        ],
+        [
+          70.5234375,
+          76.19989013671875
+        ]
+      ]
+    },
+    {
+      "title": "4.19.1 Burst Read Operation followed by Per Bank Refresh",
+      "heading_level": null,
+      "page_id": 171,
+      "polygon": [
+        [
+          71.419921875,
+          68.44921875
+        ],
+        [
+          380.58428955078125,
+          66.90234375
+        ],
+        [
+          380.58428955078125,
+          79.95465087890625
+        ],
+        [
+          70.224609375,
+          80.05078125
+        ]
+      ]
+    },
+    {
+      "title": "4.19.2 Refresh Requirement",
+      "heading_level": null,
+      "page_id": 172,
+      "polygon": [
+        [
+          70.822265625,
+          64.1953125
+        ],
+        [
+          219.8324737548828,
+          64.1953125
+        ],
+        [
+          219.8324737548828,
+          76.19989013671875
+        ],
+        [
+          69.626953125,
+          76.19989013671875
+        ]
+      ]
+    },
+    {
+      "title": "4.20 Self Refresh Operation",
+      "heading_level": null,
+      "page_id": 173,
+      "polygon": [
+        [
+          71.419921875,
+          68.8359375
+        ],
+        [
+          218.5334014892578,
+          67.2890625
+        ],
+        [
+          218.5334014892578,
+          79.95465087890625
+        ],
+        [
+          70.224609375,
+          79.95465087890625
+        ]
+      ]
+    },
+    {
+      "title": "4.20.1 Self Refresh Entry and Exit",
+      "heading_level": null,
+      "page_id": 173,
+      "polygon": [
+        [
+          71.71875,
+          89.71875
+        ],
+        [
+          249.84271240234375,
+          88.171875
+        ],
+        [
+          249.84271240234375,
+          100.95361328125
+        ],
+        [
+          70.5234375,
+          100.95361328125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 170,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          32
+        ],
+        [
+          "Line",
+          16
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 171,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          252
+        ],
+        [
+          "Line",
+          95
+        ],
+        [
+          "Footnote",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "FigureGroup",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 172,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          216
+        ],
+        [
+          "TableCell",
+          196
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Footnote",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 173,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          127
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/JESD209-4E"
+}

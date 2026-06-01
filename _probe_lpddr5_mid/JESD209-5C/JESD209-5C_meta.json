@@ -1,0 +1,368 @@
+{
+  "table_of_contents": [
+    {
+      "title": "7.2.1.4 WCK2CK Sync Operation Followed by a READ Command (cont'd)",
+      "heading_level": null,
+      "page_id": 238,
+      "polygon": [
+        [
+          71.71875,
+          73.08984375
+        ],
+        [
+          466.3900146484375,
+          73.08984375
+        ],
+        [
+          466.3900146484375,
+          86.00396728515625
+        ],
+        [
+          70.5234375,
+          86.00396728515625
+        ]
+      ]
+    },
+    {
+      "title": "Table 206 \u2014 WCK2CK Sync AC Parameters for Read Operation1,2,3,4,5",
+      "heading_level": null,
+      "page_id": 238,
+      "polygon": [
+        [
+          154.494140625,
+          97.83984375
+        ],
+        [
+          456.7541809082031,
+          97.83984375
+        ],
+        [
+          456.7541809082031,
+          112.54046630859375
+        ],
+        [
+          154.494140625,
+          112.54046630859375
+        ]
+      ]
+    },
+    {
+      "title": "7.2.1.4 WCK2CK Sync Operation Followed by a READ Command (cont'd)",
+      "heading_level": null,
+      "page_id": 239,
+      "polygon": [
+        [
+          71.71875,
+          73.86328125
+        ],
+        [
+          466.3900146484375,
+          73.86328125
+        ],
+        [
+          466.3900146484375,
+          86.00396728515625
+        ],
+        [
+          70.5234375,
+          86.00396728515625
+        ]
+      ]
+    },
+    {
+      "title": "Table 207 \u2014 WCK2CK Sync AC Parameters for Read Operation1,2,3,4,5",
+      "heading_level": null,
+      "page_id": 239,
+      "polygon": [
+        [
+          154.1953125,
+          97.83984375
+        ],
+        [
+          456.7541809082031,
+          97.83984375
+        ],
+        [
+          456.7541809082031,
+          112.54046630859375
+        ],
+        [
+          154.1953125,
+          112.54046630859375
+        ]
+      ]
+    },
+    {
+      "title": "7.2.1.4 WCK2CK Sync Operation Followed by a READ Command (cont'd)",
+      "heading_level": null,
+      "page_id": 240,
+      "polygon": [
+        [
+          71.419921875,
+          73.08984375
+        ],
+        [
+          466.3900146484375,
+          73.08984375
+        ],
+        [
+          466.3900146484375,
+          86.00396728515625
+        ],
+        [
+          70.224609375,
+          86.00396728515625
+        ]
+      ]
+    },
+    {
+      "title": "Table 208 \u2014 WCK2CK Sync AC Parameters for Read Operation1,2,3,4",
+      "heading_level": null,
+      "page_id": 240,
+      "polygon": [
+        [
+          157.82000732421875,
+          97.83984375
+        ],
+        [
+          454.365478515625,
+          97.83984375
+        ],
+        [
+          454.365478515625,
+          112.54046630859375
+        ],
+        [
+          157.82000732421875,
+          112.54046630859375
+        ]
+      ]
+    },
+    {
+      "title": "7.2.1.5 WCK2CK Sync Operation with CAS(WS_FS=1)",
+      "heading_level": null,
+      "page_id": 241,
+      "polygon": [
+        [
+          71.419921875,
+          74.00396728515625
+        ],
+        [
+          370.6540222167969,
+          73.08984375
+        ],
+        [
+          370.6540222167969,
+          86.00396728515625
+        ],
+        [
+          70.224609375,
+          86.23828125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 238,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          300
+        ],
+        [
+          "TableCell",
+          178
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 239,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          454
+        ],
+        [
+          "TableCell",
+          251
+        ],
+        [
+          "Line",
+          60
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 240,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          294
+        ],
+        [
+          "TableCell",
+          289
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 241,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          33
+        ],
+        [
+          "Line",
+          13
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/JESD209-5C"
+}
